@@ -1,4 +1,4 @@
-#**Listamos Grupos/subGrupos de negocios**  
+# **Listamos Grupos/subGrupos de negocios**  
 
      WebData data = new WebData();
      data.Data.Add(groudID); //Id del grupo
